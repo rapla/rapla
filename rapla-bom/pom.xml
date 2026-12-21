@@ -15,7 +15,7 @@
 		<ical4j.version>4.2.0</ical4j.version>
 		<rxjava.version>3.1.5</rxjava.version>
 		<spring-boot.version>4.0.8</spring-boot.version>
-		<tomcat.version>11.0.25</tomcat.version> <!-- FIXME: temporary CVE pin, see dependencyManagement note -->
+		<tomcat.version>11.0.29</tomcat.version> <!-- FIXME: temporary CVE pin, see dependencyManagement note -->
 		<java.version>17</java.version>
 		<exchange.webservice.api>2.0</exchange.webservice.api>
 		<maven.install.skip>false</maven.install.skip>
